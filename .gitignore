@@ -1,0 +1,29 @@
+# TeamsFx files
+env/.env*
+.localConfigs*
+.notification.localstore.json
+.notification.playgroundstore.json
+appPackage/build
+
+# Sensitive files and credentials
+.env*
+*.key
+*.pem
+*.pfx
+*.p12
+*.cer
+*.crt
+*.secrets.*
+
+# dependencies
+node_modules/
+
+# misc
+.deployment
+.DS_Store
+
+# build
+lib/
+
+# Dev tool directories
+/devTools/
